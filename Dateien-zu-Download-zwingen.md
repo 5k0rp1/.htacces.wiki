@@ -1,4 +1,5 @@
 Dateien zu Download zwingen, Datei nicht im Browser öffnen, per htacces
+
 AddType application/octet-stream .csv
 AddType application/octet-stream .xls
 AddType application/octet-stream .doc
